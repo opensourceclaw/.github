@@ -86,9 +86,9 @@
 
 | Identity | Role | Person |
 |:-----|:-------|:-------|
-| **The Architect** | Maintainer | [Peter Cheng](https://github.com/petercheng) |
-| **Captain** | Team Lead | Neo |
-| **Crew** | Analysis Engineer | Jarvis |
+| **The Architect** | Owner | [Peter Cheng](https://github.com/petercheng) |
+| **Captain** | Team Lead | NeoClaw |
+| **Crew** | Product Engineer | Jarvis |
 | **Crew** | Dev Engineer | Friday  |
 | **Crew** | QA Engineer | Edith  |
 | **Crew** | Release Engineer | Karen |
