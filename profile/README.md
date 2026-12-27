@@ -64,10 +64,30 @@
 
 ## Public Projects
 
+Eight public repositories — TypeScript, Apache-2.0, each shipping as an **OpenClaw plugin** (most also expose a **pi agent** adapter) — organized in three layers.
+
+### Foundation — Memory, Context & Graph
+
 | Project | Description | Stack | Latest |
 |:--------|:------------|:--------|:------:|
-| **[claw-mem](https://github.com/opensourceclaw/claw-mem)** | Three-Tier Memory System | TS | v6.26.8 |
-| **[claw-ctx](https://github.com/opensourceclaw/claw-ctx)** | Context Engine | TS | v5.0.0 |
+| **[claw-mem](https://github.com/opensourceclaw/claw-mem)** | Intelligent memory — three-tier storage (STM / LTM / Archive), write-time gating, concept-mediated graph, error pattern cards | TS | v8.0.1 |
+| **[claw-ctx](https://github.com/opensourceclaw/claw-ctx)** | Context engine — C2 confidence gating, context assembly, compaction, token budget | TS | v6.24.1 |
+| **[claw-graph](https://github.com/opensourceclaw/claw-graph)** | System graph — task organization, agent coordination, runtime lineage; governed writes + audit | TS | v0.17.0 |
+
+### Cognition & Self-Improvement
+
+| Project | Description | Stack | Latest |
+|:--------|:------------|:--------|:------:|
+| **[claw-cog](https://github.com/opensourceclaw/claw-cog)** | Cognition module — global workspace (GNWT), C0-C1-C2 architecture, metacognitive assessment | TS | v7.1.0 |
+| **[claw-rl](https://github.com/opensourceclaw/claw-rl)** | Reinforcement learning core — local-first self-improvement, pattern recognition, gated policy optimization | TS | v6.8.3 |
+| **[claw-rsi](https://github.com/opensourceclaw/claw-rsi)** | Recursive self-improvement — observe, analyze, propose, verify | TS | v6.13.2 |
+
+### Evaluation & Governance
+
+| Project | Description | Stack | Latest |
+|:--------|:------------|:--------|:------:|
+| **[claw-eva](https://github.com/opensourceclaw/claw-eva)** | Evaluation module — five-stage evaluation lifecycle: ground · verify · judge · learn | TS | v2.10.0 |
+| **[claw-gov](https://github.com/opensourceclaw/claw-gov)** | Six-layer cognitive governance — L1–L6 governance pipeline for AI agent safety | TS | v7.9.0 |
 
 ---
 
