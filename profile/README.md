@@ -102,7 +102,7 @@ Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenC
 | **Crew** | Dev Engineer | Friday  |
 | **Crew** | QA Engineer | Edith  |
 | **Crew** | Release Engineer | Karen |
-| **Crew** | Review Engineer | Vision |
+| **Crew** | Advisory Engineer | Vision |
 
 ---
 
