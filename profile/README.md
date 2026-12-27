@@ -64,7 +64,7 @@
 
 ## Public Projects
 
-Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenClaw plugin** (most also expose a **pi agent** adapter) — organized in four layers.
+Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenClaw plugin** (most also expose a **pi agent** adapter) — organized in three layers.
 
 ### Foundation — Memory, Context & Graph
 
@@ -82,17 +82,12 @@ Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenC
 | **[claw-rl](https://github.com/opensourceclaw/claw-rl)** | Reinforcement learning core — local-first self-improvement, pattern recognition, gated policy optimization | TS | v6.8.3 |
 | **[claw-rsi](https://github.com/opensourceclaw/claw-rsi)** | Recursive self-improvement — observe, analyze, propose, verify | TS | v6.13.2 |
 
-### Evaluation & Governance
+### Evaluation, Governance & Observability
 
 | Project | Description | Stack | Latest |
 |:--------|:------------|:--------|:------:|
 | **[claw-eva](https://github.com/opensourceclaw/claw-eva)** | Evaluation module — five-stage evaluation lifecycle: ground · verify · judge · learn | TS | v2.10.0 |
 | **[claw-gov](https://github.com/opensourceclaw/claw-gov)** | Six-layer cognitive governance — L1–L6 governance pipeline for AI agent safety | TS | v7.9.0 |
-
-### Observability
-
-| Project | Description | Stack | Latest |
-|:--------|:------------|:--------|:------:|
 | **[claw-obs](https://github.com/opensourceclaw/claw-obs)** | Observability module — threshold/composite alerting, metrics aggregation, behavior metrics & snowball early warning, stall detection, report-only resource budget | TS | v2.7.0 |
 
 ---
