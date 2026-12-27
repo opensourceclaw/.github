@@ -74,7 +74,7 @@ Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenC
 | **[claw-ctx](https://github.com/opensourceclaw/claw-ctx)** | Context engine — C2 confidence gating, context assembly, compaction, token budget | TS | v6.24.1 |
 | **[claw-graph](https://github.com/opensourceclaw/claw-graph)** | System graph — task organization, agent coordination, runtime lineage; governed writes + audit | TS | v0.17.0 |
 
-### Evaluation, Governance & Observability — Evaluation, Governance & Observability
+### Assurance — Evaluation, Governance & Observability
 
 | Project | Description | Stack | Latest |
 |:--------|:------------|:--------|:------:|
@@ -82,7 +82,7 @@ Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenC
 | **[claw-gov](https://github.com/opensourceclaw/claw-gov)** | Six-layer cognitive governance — L1–L6 governance pipeline for AI agent safety | TS | v7.9.0 |
 | **[claw-obs](https://github.com/opensourceclaw/claw-obs)** | Observability module — threshold/composite alerting, metrics aggregation, behavior metrics & snowball early warning, stall detection, report-only resource budget | TS | v2.7.0 |
 
-### Cognition & Self-Improvement — Cognition, Reinforcement Learning & Self-Improvement
+### Intelligence — Reinforcement Learning, Cognition & Self-Improvement
 
 | Project | Description | Stack | Latest |
 |:--------|:------------|:--------|:------:|
