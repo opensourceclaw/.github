@@ -74,21 +74,21 @@ Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenC
 | **[claw-ctx](https://github.com/opensourceclaw/claw-ctx)** | Context engine — C2 confidence gating, context assembly, compaction, token budget | TS | v6.24.1 |
 | **[claw-graph](https://github.com/opensourceclaw/claw-graph)** | System graph — task organization, agent coordination, runtime lineage; governed writes + audit | TS | v0.17.0 |
 
-### Cognition & Self-Improvement
-
-| Project | Description | Stack | Latest |
-|:--------|:------------|:--------|:------:|
-| **[claw-cog](https://github.com/opensourceclaw/claw-cog)** | Cognition module — global workspace (GNWT), C0-C1-C2 architecture, metacognitive assessment | TS | v7.1.0 |
-| **[claw-rl](https://github.com/opensourceclaw/claw-rl)** | Reinforcement learning core — local-first self-improvement, pattern recognition, gated policy optimization | TS | v6.8.3 |
-| **[claw-rsi](https://github.com/opensourceclaw/claw-rsi)** | Recursive self-improvement — observe, analyze, propose, verify | TS | v6.13.2 |
-
-### Evaluation, Governance & Observability
+### Evaluation, Governance & Observability — Evaluation, Governance & Observability
 
 | Project | Description | Stack | Latest |
 |:--------|:------------|:--------|:------:|
 | **[claw-eva](https://github.com/opensourceclaw/claw-eva)** | Evaluation module — five-stage evaluation lifecycle: ground · verify · judge · learn | TS | v2.10.0 |
 | **[claw-gov](https://github.com/opensourceclaw/claw-gov)** | Six-layer cognitive governance — L1–L6 governance pipeline for AI agent safety | TS | v7.9.0 |
 | **[claw-obs](https://github.com/opensourceclaw/claw-obs)** | Observability module — threshold/composite alerting, metrics aggregation, behavior metrics & snowball early warning, stall detection, report-only resource budget | TS | v2.7.0 |
+
+### Cognition & Self-Improvement — Cognition, Reinforcement Learning & Self-Improvement
+
+| Project | Description | Stack | Latest |
+|:--------|:------------|:--------|:------:|
+| **[claw-cog](https://github.com/opensourceclaw/claw-cog)** | Cognition module — global workspace (GNWT), C0-C1-C2 architecture, metacognitive assessment | TS | v7.1.0 |
+| **[claw-rl](https://github.com/opensourceclaw/claw-rl)** | Reinforcement learning core — local-first self-improvement, pattern recognition, gated policy optimization | TS | v6.8.3 |
+| **[claw-rsi](https://github.com/opensourceclaw/claw-rsi)** | Recursive self-improvement — observe, analyze, propose, verify | TS | v6.13.2 |
 
 ---
 
