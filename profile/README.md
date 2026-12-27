@@ -64,7 +64,7 @@
 
 ## Public Projects
 
-Eight public repositories — TypeScript, Apache-2.0, each shipping as an **OpenClaw plugin** (most also expose a **pi agent** adapter) — organized in three layers.
+Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenClaw plugin** (most also expose a **pi agent** adapter) — organized in four layers.
 
 ### Foundation — Memory, Context & Graph
 
@@ -88,6 +88,12 @@ Eight public repositories — TypeScript, Apache-2.0, each shipping as an **Open
 |:--------|:------------|:--------|:------:|
 | **[claw-eva](https://github.com/opensourceclaw/claw-eva)** | Evaluation module — five-stage evaluation lifecycle: ground · verify · judge · learn | TS | v2.10.0 |
 | **[claw-gov](https://github.com/opensourceclaw/claw-gov)** | Six-layer cognitive governance — L1–L6 governance pipeline for AI agent safety | TS | v7.9.0 |
+
+### Observability
+
+| Project | Description | Stack | Latest |
+|:--------|:------------|:--------|:------:|
+| **[claw-obs](https://github.com/opensourceclaw/claw-obs)** | Observability module — threshold/composite alerting, metrics aggregation, behavior metrics & snowball early warning, stall detection, report-only resource budget | TS | v2.7.0 |
 
 ---
 
