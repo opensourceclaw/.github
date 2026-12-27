@@ -97,17 +97,6 @@ Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenC
 
 ---
 
-## Version Roadmap
-
-| Phase | Timeline | Theme | Key Deliverables |
-|:------|:---------|:------|:-----------------|
-| **v3.x** | 2026-05 | Foundation | HKAA Multi-Agent, Three-Tier Memory |
-| **v4.x** | 2026-05 | Capability | D-MAS Orchestration, Process Reward, Safety Governance |
-| **v5.x** | 2026-06 | Self-Evolution | Perception Loop, Continual Learning, Meta-Learning |
-| **v6.x** | 2027-Q3 | Emergence | Multi-Brain Federation, Collective Intelligence |
-
----
-
 ## People
 
 | Identity | Role | Person |
