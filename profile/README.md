@@ -96,7 +96,7 @@ Nine public repositories — TypeScript, Apache-2.0, each shipping as an **OpenC
 
 | Identity | Role | Person |
 |:-----|:-------|:-------|
-| **The Architect** | Owner | [Peter Cheng](https://github.com/petercheng) |
+| **The Architect** | Maintainer | [Peter Cheng](https://github.com/petercheng) |
 | **Captain** | Team Lead | NeoClaw |
 | **Crew** | Product Engineer | Jarvis |
 | **Crew** | Dev Engineer | Friday  |
